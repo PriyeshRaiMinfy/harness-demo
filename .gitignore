@@ -1,0 +1,58 @@
+# --- Terraform ---
+# Local .terraform directories (plugins and providers)
+**/.terraform/
+
+# .tfstate files (Contains sensitive state data - NEVER commit these)
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Exclude sensitive variables
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+
+# --- Node.js ---
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables (Sensitive)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+# --- IDE & OS ---
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Mac (in case a teammate uses Mac)
+.DS_Store
+
+# VS Code
+.vscode/
+*.code-workspace
