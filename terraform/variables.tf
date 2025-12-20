@@ -7,5 +7,5 @@ variable "aws_region" {
 variable "cluster_name" {
   description = "Name of the EKS cluster"
   type        = string
-  default     = "harness-demo-cluster"
+  default     = "harness-demo-cluster-v2"
 }
